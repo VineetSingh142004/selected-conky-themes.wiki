@@ -1,0 +1,1 @@
+![](https://github.com/VineetSingh142004/selected-conky-themes/blob/main/Screenshot%20from%202021-07-03%2000-08-55.png)
